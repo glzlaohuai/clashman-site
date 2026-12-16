@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://clashman.hiimobapps.cn/sitemap.xml
